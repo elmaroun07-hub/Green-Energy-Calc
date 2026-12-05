@@ -64,6 +64,8 @@ A smaller, self-contained copy of the core code, which runs with no database, ne
 
 Live demo. No agency uses it yet. I'm looking for a first partner in Andalusia: housing agencies, municipalities and energy-poverty researchers. Contact: elmaroun07@gmail.com
 
+**What a first test looks like.** You pick an area of Córdoba you know. I send one page with five buildings from the screening, with the public sources and uncertainty band behind each score. On a 20-minute call you tell me which building you would look at differently and what the screening missed. No data from your side is needed. The municipality dashboard ([#15](https://github.com/elmaroun07-hub/Voltura/issues/15)) stays an idea until a first partner has tested the screening this way.
+
 The screening says where a technical visit should look first. It is not a grade, a pass-or-fail verdict or a decision about any household. The calculator's figures are estimates, not energy, financial or legal advice.
 
 Single-family houses are scored but not published one by one: the public list, building pages and CSV export show buildings with two or more dwellings. An agency working with Voltura gets an access key that shows every scored building; each use of a key is logged. Privacy notice: https://voltura-web.onrender.com/privacy.html
